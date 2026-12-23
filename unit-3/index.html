@@ -1,1 +1,162 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Student Information Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 400px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+
+        .card-header {
+            background: #1769aa;
+            color: white;
+            padding: 30px 20px;
+        }
+
+        .profile-icon {
+            width: 90px;
+            height: 90px;
+            background: white;
+            color: #1769aa;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .card-header h1 {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .card-header p {
+            font-size: 14px;
+        }
+
+        .card-body {
+            padding: 25px;
+            text-align: left;
+        }
+
+        .info {
+            margin-bottom: 18px;
+        }
+
+        .info h3 {
+            color: #1769aa;
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .info p {
+            color: #444;
+            font-size: 14px;
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+        }
+
+        .card-footer {
+            background: #f8fafc;
+            padding: 18px;
+            font-size: 14px;
+        }
+
+        .card-footer a {
+            color: #1769aa;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                max-width: 100%;
+            }
+
+            .card-header h1 {
+                font-size: 21px;
+            }
+
+            .card-body {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="card-header">
+            <div class="profile-icon">SC</div>
+
+            <h1>Shubham Chaurasia</h1>
+            <p>Student | Computer Science</p>
+        </div>
+
+        <div class="card-body">
+
+            <div class="info">
+                <h3>Roll Number</h3>
+                <p>RU-26-00597</p>
+            </div>
+
+            <div class="info">
+                <h3>University</h3>
+                <p>Rungta International Skills University, Bhilai</p>
+            </div>
+
+            <div class="info">
+                <h3>Course</h3>
+                <p>Computer Science</p>
+            </div>
+
+            <div class="info">
+                <h3>Skills</h3>
+                <p>HTML, CSS, Python and Basic Programming</p>
+            </div>
+
+        </div>
+
+        <div class="card-footer">
+            GitHub:
+            <a href="https://github.com/shubhamchaurasia0106"
+               target="_blank">
+                shubhamchaurasia0106
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
